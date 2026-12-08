@@ -1,0 +1,295 @@
+h2{
+  color: var(--color-primario-claro);
+}
+
+.pagina-cliente {
+  font-family: var(--fuente-dashboard);
+  background-color: var(--color-blanco);
+  width: 100%;
+  min-height: 100vh;
+}
+
+.barra-superior-cliente {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: var(--espacio-md) var(--espacio-lg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-sm);
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo-pagina-cliente {
+  font-size: var(--texto-titulo);
+  margin: 0;
+}
+
+.boton-salir-cliente {
+  background-color: var(--color-blanco);
+  color: var(--color-primario);
+  border: 1px solid var(--color-blanco);
+  padding: var(--espacio-xs) 12px;
+  cursor: pointer;
+}
+
+.contenido-cliente {
+  max-width: var(--ancho-contenido);
+  margin: 0 auto;
+  padding: var(--espacio-xl) var(--espacio-lg);
+  text-align: center;
+}
+
+.bienvenida-cliente {
+  font-size: var(--texto-titulo);
+  margin-bottom: 25px;
+  color: var(--color-primario-claro);
+}
+
+.menu-cliente {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+  margin-bottom: 48px;
+}
+
+.boton-menu-cliente {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: 1px solid var(--color-blanco);
+  padding: 14px 26px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.boton-menu-cliente {
+  text-decoration: none;
+}
+
+.boton-menu-cliente:hover {
+  background-color: var(--color-primario-claro);
+}
+
+@media (min-width: 768px) {
+  .menu-cliente {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.mensaje-error-cliente {
+  color: var(--color-error);
+  margin-bottom: var(--espacio-sm);
+  font-size: var(--texto-normal);
+}
+
+.texto-ayuda-cliente {
+  color: var(--color-primario-claro);
+  font-size: var(--texto-normal);
+}
+
+.caja-cliente .texto-ayuda-cliente {
+  color: var(--color-texto-caja);
+}
+
+.caja-cliente {
+  background-color: var(--color-fondo-caja);
+  border: var(--borde);
+  padding: var(--espacio-lg);
+  margin-bottom: var(--espacio-lg);
+  text-align: left;
+}
+
+.subtitulo-cliente {
+  font-size: 19px;
+  margin-top: 0;
+  color: var(--color-primario-claro);
+}
+
+.boton-volver-cliente {
+  background-color: var(--color-texto-caja);
+  color: var(--color-blanco);
+  border: none;
+  padding: 7px 14px;
+  margin-bottom: var(--espacio-md);
+  font-size: var(--texto-chico);
+  cursor: pointer;
+}
+
+.boton-nuevo-cliente {
+  background-color: var(--color-primario-claro);
+  color: var(--color-blanco);
+  border: none;
+  padding: 9px 16px;
+  margin-bottom: var(--espacio-md);
+  margin-left: 8px;
+  font-size: var(--texto-normal);
+  cursor: pointer;
+}
+
+.formulario-cliente {
+  border: var(--borde-punteado);
+  padding: var(--espacio-sm);
+  margin-bottom: var(--espacio-md);
+}
+
+.formulario-cliente label {
+  display: block;
+  margin-top: 8px;
+  font-size: var(--texto-normal);
+  color: var(--color-texto-caja);
+}
+
+.formulario-cliente input[type="text"],
+.formulario-cliente select {
+  width: 100%;
+  padding: var(--espacio-xs);
+  border: var(--borde);
+  background-color: var(--color-blanco);
+  color: var(--color-negro);
+}
+
+.botones-formulario-cliente {
+  margin-top: 12px;
+}
+
+.botones-formulario-cliente button {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  padding: var(--espacio-xs) 12px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.lista-cliente {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detalle-item-cliente {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  width: 100%;
+}
+
+.imagen-servicio-cliente {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: var(--borde-suave);
+  border-radius: var(--radio-sm);
+  background-color: var(--color-fondo-imagen);
+}
+
+.lista-servicios-cliente {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.item-lista-cliente {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  border-bottom: var(--borde);
+  padding: var(--espacio-sm) 0;
+  font-size: var(--texto-normal);
+}
+
+.botones-item-cliente {
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--espacio-xs);
+}
+
+.botones-item-cliente button {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  padding: 5px 12px;
+  font-size: var(--texto-chico);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .item-lista-cliente {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .detalle-item-cliente {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .imagen-servicio-cliente {
+    width: 180px;
+    height: 140px;
+  }
+
+  .card-servicio-cliente {
+    align-items: center;
+  }
+}
+
+.card-servicio-cliente .botones-item-cliente {
+  align-self: center;
+  width: auto;
+}
+
+.card-servicio-cliente .botones-item-cliente button {
+  height: auto;
+  background-color: transparent;
+  color: var(--color-primario);
+  border: 1px solid var(--color-borde-boton);
+  border-radius: 999px;
+  padding: var(--espacio-xs) 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.card-servicio-cliente .botones-item-cliente button:hover {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border-color: var(--color-primario);
+}
+
+.card-servicio-cliente {
+  background-color: var(--color-blanco);
+  border: var(--borde-suave);
+  border-radius: var(--radio-md);
+  padding: 16px;
+  box-shadow: var(--sombra-card);
+}
+
+.guardar-tablero-cliente {
+  display: block;
+  margin-top: var(--espacio-xs);
+}
+
+.guardar-tablero-cliente select {
+  padding: 4px;
+  border: var(--borde);
+  background-color: var(--color-blanco);
+  color: var(--color-negro);
+  color-scheme: light;
+  margin-right: var(--espacio-xs);
+}
+
+.tablero-cliente {
+  border: 1px solid var(--color-borde-punteado);
+  padding: var(--espacio-sm) var(--espacio-md);
+  margin-bottom: var(--espacio-md);
+}

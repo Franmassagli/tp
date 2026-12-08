@@ -1,0 +1,307 @@
+h2{
+  color: var(--color-primario-claro);
+}
+
+.pagina-empresa {
+  font-family: var(--fuente-dashboard);
+  background-color: var(--color-blanco);
+  width: 100%;
+  min-height: 100vh;
+}
+
+.barra-superior-empresa {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: var(--espacio-md) var(--espacio-lg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-sm);
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo-pagina-empresa {
+  font-size: var(--texto-titulo);
+  margin: 0;
+}
+
+.boton-salir-empresa {
+  background-color: var(--color-blanco);
+  color: var(--color-primario);
+  border: 1px solid var(--color-blanco);
+  padding: var(--espacio-xs) 12px;
+  cursor: pointer;
+}
+
+.contenido-empresa {
+  max-width: var(--ancho-contenido);
+  margin: 0 auto;
+  padding: var(--espacio-xl) var(--espacio-lg);
+  text-align: center;
+}
+
+.bienvenida-empresa {
+  font-size: var(--texto-titulo);
+  margin-bottom: 25px;
+  color: var(--color-primario-claro);
+}
+
+.alerta-pago-empresa {
+  max-width: 640px;
+  margin: 0 auto 24px;
+  padding: 16px 18px;
+  border: 2px solid;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.alerta-pago-titulo {
+  margin: 0 0 var(--espacio-xs);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.alerta-pago-texto {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.alerta-pago-exito {
+  background-color: var(--alerta-exito-fondo);
+  border-color: var(--alerta-exito-borde);
+  color: var(--alerta-exito-texto);
+}
+
+.alerta-pago-error {
+  background-color: var(--alerta-error-fondo);
+  border-color: var(--alerta-error-borde);
+  color: var(--alerta-error-texto);
+}
+
+.menu-empresa {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-sm);
+  margin-bottom: 48px;
+}
+
+.boton-menu-empresa {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: 1px solid var(--color-blanco);
+  padding: 14px 26px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.boton-menu-empresa:hover {
+  background-color: var(--color-primario-claro);
+}
+
+@media (min-width: 768px) {
+  .menu-empresa {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.mensaje-error-empresa {
+  color: var(--color-error);
+  margin-bottom: var(--espacio-sm);
+  font-size: var(--texto-normal);
+}
+
+.texto-ayuda-empresa {
+  color: var(--color-primario-claro);
+  font-size: var(--texto-normal);
+}
+
+.caja-empresa .texto-ayuda-empresa {
+  color: var(--color-texto-caja);
+}
+
+.caja-empresa {
+  background-color: var(--color-fondo-caja);
+  border: var(--borde);
+  padding: var(--espacio-lg);
+  margin-bottom: var(--espacio-lg);
+  text-align: left;
+}
+
+.subtitulo-empresa {
+  font-size: 19px;
+  margin-top: 0;
+  color: var(--color-primario-claro);
+}
+
+.boton-nuevo-empresa {
+  background-color: var(--color-primario-claro);
+  color: var(--color-blanco);
+  border: none;
+  padding: 9px 16px;
+  font-size: var(--texto-normal);
+  cursor: pointer;
+}
+
+.boton-nuevo-empresa:disabled {
+  background-color: var(--color-deshabilitado);
+  cursor: not-allowed;
+}
+
+.acciones-servicios-empresa {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: var(--espacio-md);
+}
+
+.formulario-empresa {
+  border: var(--borde-punteado);
+  padding: var(--espacio-sm);
+  margin-bottom: var(--espacio-md);
+}
+
+.formulario-empresa label {
+  display: block;
+  margin-top: 8px;
+  font-size: var(--texto-normal);
+  color: var(--color-texto-caja);
+}
+
+.formulario-empresa input[type="text"],
+.formulario-empresa textarea,
+.formulario-empresa select {
+  width: 100%;
+  padding: var(--espacio-xs);
+  border: var(--borde);
+  background-color: var(--color-blanco);
+  color: var(--color-negro);
+}
+
+.formulario-empresa textarea {
+  height: 60px;
+}
+
+.formulario-empresa input[type="file"] {
+  color: var(--color-negro);
+}
+
+.imagen-previa-empresa {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: var(--borde);
+  margin-top: 8px;
+}
+
+.detalle-item-empresa {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  width: 100%;
+}
+
+.imagen-servicio-empresa {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: var(--borde-suave);
+  border-radius: var(--radio-sm);
+  background-color: var(--color-fondo-imagen);
+}
+
+.lista-servicios-empresa {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.label-check-empresa {
+  margin-top: var(--espacio-sm);
+}
+
+.label-check-empresa input {
+  width: auto;
+  margin-right: 5px;
+}
+
+.botones-formulario-empresa {
+  margin-top: 12px;
+}
+
+.botones-formulario-empresa button {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  padding: var(--espacio-xs) 12px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.lista-empresa {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-lista-empresa {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  border-bottom: var(--borde);
+  padding: var(--espacio-sm) 0;
+  font-size: var(--texto-normal);
+}
+
+.botones-item-empresa {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: var(--espacio-xs);
+}
+
+.botones-item-empresa button {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: none;
+  padding: 5px 12px;
+  font-size: var(--texto-chico);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .item-lista-empresa {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .detalle-item-empresa {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .imagen-servicio-empresa {
+    width: 180px;
+    height: 140px;
+  }
+
+  .card-servicio-empresa {
+    align-items: stretch;
+  }
+}
+
+.card-servicio-empresa {
+  background-color: var(--color-blanco);
+  border: var(--borde-suave);
+  border-radius: var(--radio-md);
+  padding: 16px;
+  box-shadow: var(--sombra-card);
+}
