@@ -89,3 +89,7 @@ Para frenarlo, volvé a esa terminal y apretá `Ctrl + C`.
 
 # Link del (PR)
 https://github.com/utnfrrodsw/tp/pull/271
+
+## Documentación de la API
+
+Con la API levantada, la documentación (Swagger) está en http://localhost:4000/api/docs. El JSON de OpenAPI está en http://localhost:4000/api/docs.json.

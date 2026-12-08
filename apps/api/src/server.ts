@@ -1,6 +1,7 @@
 import path from 'path';
 import express from 'express';
 import cors from 'cors';
+import swaggerUi from 'swagger-ui-express';
 import dotenv from 'dotenv';
 import { randomBytes } from 'crypto';
 import { fileURLToPath } from 'url';
@@ -14,7 +15,8 @@ import servicioRoutes from './modules/servicios/routes/servicio.routes.js';
 import tableroRoutes from './modules/tableros/routes/tablero.routes.js';
 import paymentRoutes from './modules/payment/routes/payment.routes.js';
 
-import { apiErrorHandler, respondWithError } from './shared/api-error.js';
+import { ApiError, apiErrorHandler } from './shared/api-error.js';
+import { openApiDocument } from './docs/openapi.js';
 
 const nombreArchivoActual = fileURLToPath(import.meta.url);
 const carpetaActual = path.dirname(nombreArchivoActual);
@@ -28,7 +30,6 @@ if (!process.env.JWT_SECRET) {
 }
 
 const app = express();
-const PORT = process.env.PORT || 4000;
 
 // CORS solo se activa si se configuran orígenes externos permitidos
 const corsOriginsEnv = process.env.CORS_ORIGINS;
@@ -58,6 +59,12 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
+// Documentación de la API (Swagger)
+app.get('/api/docs.json', (_req, res) => {
+  res.json(openApiDocument);
+});
+app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(openApiDocument));
+
 app.use('/api/auth', authRoutes);
 app.use('/api/eventos', eventoRoutes);
 app.use('/api/usuarios', usuarioRoutes);
@@ -67,14 +74,19 @@ app.use('/api/servicios', servicioRoutes);
 app.use('/api/tableros', tableroRoutes);
 app.use('/api/payment', paymentRoutes);
 
-app.use('/api', (_req, res) => {
-  respondWithError(res, 404, 'NOT_FOUND', 'Ruta de API no encontrada');
+app.use('/api', () => {
+  throw new ApiError(404, 'NOT_FOUND', 'Ruta de API no encontrada');
 });
 
 app.use(apiErrorHandler);
 
-app.listen(PORT, () => {
-  console.log(`Servidor backend escuchando en el puerto ${PORT}`);
-});
+// Durante los tests (vitest pone NODE_ENV=test) no levantamos el servidor:
+// los tests usan la app directamente con supertest.
+if (process.env.NODE_ENV !== 'test') {
+  const PORT = process.env.PORT || 4000;
+  app.listen(PORT, () => {
+    console.log(`Servidor backend escuchando en el puerto ${PORT}`);
+  });
+}
 
 export default app;
